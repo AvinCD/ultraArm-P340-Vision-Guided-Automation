@@ -1,6 +1,6 @@
-M.I.L.O.
-Manipulation Intelligence and Logistics Operator
-# ultraArm P340 | Vision-Guided Robotic Automation 
+# M.I.L.O.
+# Manipulation Intelligence and Logistics Operator
+ultraArm P340 | Vision-Guided Robotic Automation 
 
 `Robotics` `Computer Vision` `Industrial Automation` `Python` `YOLO11`
 
